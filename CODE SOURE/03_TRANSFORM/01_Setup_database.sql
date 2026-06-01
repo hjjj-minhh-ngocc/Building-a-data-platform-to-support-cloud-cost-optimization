@@ -1,0 +1,2 @@
+create database cap2pj
+create database cap2_schema
